@@ -1,4 +1,4 @@
-NGLSO is an AI-powered global learning platform.
+COLESO is an AI-powered global learning platform.
 
 Features:
 - AI Tutor
